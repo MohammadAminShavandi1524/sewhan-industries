@@ -1,0 +1,41 @@
+{
+  "title": "품질관리",
+  "heading": "품질관리",
+  "description": "당사는 불량 예방, 치수 정밀도의 일관성 유지 및 고객 요구사항 충족을 위해 전 제조공정에 걸쳐 품질관리를 실시합니다.",
+  "QualityControl": {
+    "title": "품질관리 절차",
+    "Items": {
+      "incomingInspection": {
+        "title": "입고 소재 검사",
+        "description": "입고된 소재를 구매 사양 및 관련 서류에 따라 확인합니다."
+      },
+      "firstArticleInspection": {
+        "title": "초도품 검사",
+        "description": "초기 생산 부품의 주요 치수를 검사하여 요구 사양을 확인합니다."
+      },
+      "inProcessInspection": {
+        "title": "공정 검사",
+        "description": "가공 과정에서 주요 치수를 지속적으로 확인하고 관리합니다."
+      },
+      "finalInspection": {
+        "title": "최종 검사",
+        "description": "출하 전 완성 부품을 고객 도면 및 합의된 요구사항에 따라 검사합니다."
+      },
+      "materialTraceability": {
+        "title": "소재 이력 관리",
+        "description": "필요에 따라 소재 식별 정보 및 생산 이력을 관리합니다."
+      }
+    }
+  },
+  "Documentation": {
+    "title": "품질 관련 서류",
+    "description": "프로젝트의 요구사항에 따라 다음과 같은 서류를 제공합니다.",
+    "items": [
+      "치수 검사 성적서",
+      "재질 시험 성적서",
+      "초도품 검사 성적서",
+      "열처리 성적서",
+      "표면처리 성적서"
+    ]
+  }
+}

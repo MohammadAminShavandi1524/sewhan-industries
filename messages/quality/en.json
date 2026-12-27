@@ -1,0 +1,41 @@
+{
+  "title": "Quality Management",
+  "heading": "Quality Management",
+  "description": "Quality management is integrated into every stage of our manufacturing process, with a focus on preventing errors, maintaining dimensional consistency and meeting customer specifications.",
+  "QualityControl": {
+    "title": "Quality Control",
+    "Items": {
+      "incomingInspection": {
+        "title": "Incoming Material Inspection",
+        "description": "Incoming materials are reviewed against purchasing specifications and relevant documentation."
+      },
+      "firstArticleInspection": {
+        "title": "First Article Inspection",
+        "description": "Initial manufactured components are inspected to verify critical dimensions."
+      },
+      "inProcessInspection": {
+        "title": "In-Process Inspection",
+        "description": "Selected dimensions are monitored throughout the machining process."
+      },
+      "finalInspection": {
+        "title": "Final Inspection",
+        "description": "Finished components are checked against customer drawings and agreed requirements before shipment."
+      },
+      "materialTraceability": {
+        "title": "Material Traceability",
+        "description": "Material identification and production records are maintained as required."
+      }
+    }
+  },
+  "Documentation": {
+    "title": "Quality Documentation",
+    "description": "The following documents are available according to project requirements.",
+    "items": [
+      "Dimensional Inspection Reports",
+      "Material Test Certificates",
+      "First Article Inspection Reports",
+      "Heat Treatment Reports",
+      "Surface Treatment Reports"
+    ]
+  }
+}

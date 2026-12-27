@@ -1,0 +1,29 @@
+{
+  "title": "Careers",
+  "heading": "Build Your Career in Precision Manufacturing",
+  "description": "At Sewhan Industries, we value technical expertise, teamwork and continuous improvement in our manufacturing environment.",
+  "WorkingEnvironment": {
+    "title": "Working at Sewhan Industries",
+    "items": [
+      "Technical training and professional development",
+      "Safe working environment",
+      "Collaborative engineering and production teams",
+      "Practical manufacturing experience"
+    ]
+  },
+  "Departments": {
+    "title": "Career Opportunities",
+    "items": [
+      "Production",
+      "Manufacturing Engineering",
+      "Quality Management",
+      "Equipment Maintenance",
+      "Sales",
+      "Administration"
+    ]
+  },
+  "OpenPositions": {
+    "title": "Current Openings",
+    "message": "There are no open positions at this time. Please check this page periodically for future opportunities."
+  }
+}

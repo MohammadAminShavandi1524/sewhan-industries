@@ -1,0 +1,249 @@
+{
+  "LocaleLayout": {
+    "title": "Sewhan Industries Co., Ltd.",
+    "description": "Precision machining and custom manufacturing solutions for industrial applications."
+  },
+  "Header": {
+    "brandName": "SEWHAN",
+    "companySuffix": "INDUSTRIES CO., LTD.",
+    "slogan": "Precision in Every Detail.",
+    "established": "Since 2004",
+    "TopBar": {
+      "home": "HOME",
+      "sitemap": "SITEMAP"
+    },
+    "Navigation": {
+      "home": "Home",
+      "aboutUs": "About Us",
+      "companyOverview": "Company Overview",
+      "ceoMessage": "CEO Message",
+      "history": "Company History",
+      "visionValues": "Vision & Values",
+      "capabilities": "Capabilities",
+      "cncMilling": "CNC Milling",
+      "cncTurning": "CNC Turning",
+      "fiveAxisMachining": "5-Axis Machining",
+      "precisionGrinding": "Precision Grinding",
+      "surfaceTreatment": "Surface Treatment",
+      "assemblyServices": "Mechanical Assembly",
+      "materials": "Materials",
+      "industries": "Industries",
+      "products": "Products",
+      "precisionMachinedParts": "Precision Machined Parts",
+      "shaftsBushings": "Shafts & Bushings",
+      "flangesHousings": "Flanges & Housings",
+      "customComponents": "Custom Components",
+      "jigsFixtures": "Jigs & Fixtures",
+      "qualityFacilities": "Quality & Facilities",
+      "qualityManagement": "Quality Management",
+      "manufacturingEquipment": "Manufacturing Equipment",
+      "inspectionEquipment": "Inspection Equipment",
+      "productionProcess": "Production Process",
+      "news": "News",
+      "contactUs": "Contact Us",
+      "requestQuote": "Request a Quote",
+      "faq": "FAQ"
+    },
+    "LanguageSwitcher": {
+      "label": "Select language"
+    },
+    "MobileMenu": {
+      "open": "Open menu",
+      "close": "Close menu",
+      "expand": "Expand submenu",
+      "collapse": "Collapse submenu"
+    }
+  },
+  "Home": {
+    "title": "Sewhan Industries Co., Ltd.",
+    "description": "Precision in Every Detail.",
+    "Hero": {
+      "label": "Company introduction",
+      "carouselLabel": "Carousel",
+      "slideLabel": "Slide",
+      "slide01": {
+        "title": "Precision in Every Detail.",
+        "description": "Advanced CNC machining and precision manufacturing solutions for demanding industrial applications.",
+        "primaryButton": "Explore Our Capabilities",
+        "secondaryButton": "Request a Quote"
+      },
+      "slide02": {
+        "title": "Built for Industrial Performance.",
+        "description": "From individual components to complex mechanical assemblies, we deliver manufacturing solutions tailored to your engineering requirements.",
+        "primaryButton": "Discover Our Products"
+      },
+      "slide03": {
+        "title": "Reliable Manufacturing. Consistent Quality.",
+        "description": "Combining experienced engineering, advanced equipment and systematic quality control throughout every stage of production.",
+        "primaryButton": "Our Quality Standards"
+      },
+      "Controls": {
+        "previous": "Previous slide",
+        "next": "Next slide",
+        "goToSlide": "Go to slide {number}",
+        "pause": "Pause slideshow",
+        "play": "Play slideshow"
+      }
+    },
+    "CompanyOverview": {
+      "title": "Your Partner in Precision Manufacturing",
+      "paragraph1": "Founded in 2004 in Changwon, South Korea, Sewhan Industries specializes in precision machining and the manufacturing of custom metal components.",
+      "paragraph2": "Our manufacturing capabilities include CNC milling, turning, grinding and mechanical assembly. We work closely with customers to understand their technical requirements and develop practical manufacturing solutions.",
+      "paragraph3": "From prototype development to repeat production, our focus remains on dimensional accuracy, consistent quality and reliable delivery.",
+      "button": "Learn More About Us"
+    },
+    "CompanyStatistics": {
+      "title": "Company at a Glance",
+      "Items": {
+        "experience": "Years of Experience",
+        "machines": "Manufacturing Machines",
+        "employees": "Employees",
+        "area": "Manufacturing Area"
+      }
+    },
+    "Capabilities": {
+      "title": "Comprehensive Machining Solutions",
+      "description": "We provide a range of manufacturing services designed to meet the technical requirements of modern industrial applications.",
+      "button": "View All Capabilities",
+      "Items": {
+        "cncMilling": {
+          "title": "CNC Milling",
+          "description": "Precision milling of complex geometries, structural components and custom metal parts."
+        },
+        "cncTurning": {
+          "title": "CNC Turning",
+          "description": "Accurate production of cylindrical components, shafts, sleeves and threaded parts."
+        },
+        "fiveAxisMachining": {
+          "title": "5-Axis Machining",
+          "description": "Multi-axis machining for complex components requiring multiple machining angles."
+        },
+        "precisionGrinding": {
+          "title": "Precision Grinding",
+          "description": "Fine surface finishing and dimensional refinement for critical mechanical components."
+        },
+        "surfaceTreatment": {
+          "title": "Surface Treatment",
+          "description": "Surface finishing and protective treatments coordinated with specialized processing partners."
+        },
+        "assemblyServices": {
+          "title": "Mechanical Assembly",
+          "description": "Assembly of machined components into functional mechanical units."
+        }
+      }
+    },
+    "FeaturedProducts": {
+      "title": "Engineered for Your Application",
+      "description": "Our components are manufactured according to customer drawings, material specifications and application requirements.",
+      "button": "Explore Our Products",
+      "Items": {
+        "precisionMachinedParts": "Precision Machined Parts",
+        "shaftsBushings": "Shafts & Bushings",
+        "flangesHousings": "Flanges & Housings",
+        "customComponents": "Custom Components",
+        "jigsFixtures": "Jigs & Fixtures"
+      }
+    },
+    "Industries": {
+      "title": "Supporting a Wide Range of Industries",
+      "description": "Our machining expertise supports manufacturers across a variety of industrial sectors.",
+      "Items": {
+        "automotive": "Automotive",
+        "industrialMachinery": "Industrial Machinery",
+        "semiconductorEquipment": "Semiconductor Equipment",
+        "energy": "Energy",
+        "roboticsAutomation": "Robotics & Automation"
+      }
+    },
+    "Quality": {
+      "title": "Quality Throughout Every Process",
+      "paragraph1": "Quality management begins with material verification and continues through machining, dimensional inspection and final packaging.",
+      "paragraph2": "Our production procedures are designed to maintain consistency, traceability and compliance with customer specifications.",
+      "button": "Our Quality Management"
+    },
+    "Facilities": {
+      "title": "Manufacturing Infrastructure",
+      "description": "Our production facility brings together CNC machining equipment, inspection systems and dedicated assembly areas to support a broad range of manufacturing requirements.",
+      "button": "Explore Our Facilities"
+    }
+  },
+  "News": {
+    "title": "News & Updates",
+    "viewAll": "View All News",
+    "Items": {
+      "cncCapacity": {
+        "title": "Expansion of CNC Machining Capacity",
+        "paragraphs": [
+          "Sewhan Industries has expanded its CNC machining capacity with the installation of additional machining centers at its Changwon facility.",
+          "The new equipment will support increased production flexibility and the manufacturing of more complex industrial components."
+        ]
+      },
+      "inspectionEquipment": {
+        "title": "Introduction of New Inspection Equipment",
+        "paragraphs": [
+          "A new coordinate measuring system has been introduced to strengthen dimensional inspection capabilities.",
+          "The equipment will support the inspection of complex geometries and precision-machined components."
+        ]
+      },
+      "safetyTraining": {
+        "title": "Annual Workplace Safety Training",
+        "paragraphs": [
+          "Sewhan Industries conducted its annual workplace safety training program for production and engineering personnel.",
+          "The program covered equipment operation, workplace organization and emergency response procedures."
+        ]
+      },
+      "processImprovement": {
+        "title": "Manufacturing Process Improvement Program",
+        "paragraphs": [
+          "A new internal improvement program has been introduced to review machining efficiency, reduce production waste and improve manufacturing consistency."
+        ]
+      },
+      "anniversary": {
+        "title": "Sewhan Industries Celebrates Its 10th Anniversary",
+        "paragraphs": [
+          "Sewhan Industries celebrated ten years of precision manufacturing.",
+          "We extend our appreciation to our employees, customers and business partners for their continued support throughout our development."
+        ]
+      },
+      "managementUpgrade": {
+        "title": "Production Management System Upgrade",
+        "paragraphs": [
+          "Sewhan Industries has completed an upgrade to its internal production management system to improve manufacturing scheduling and material tracking."
+        ]
+      }
+    }
+  },
+  "Footer": {
+    "navigationLabel": "Footer navigation",
+    "Company": {
+      "description": "Precision machining and custom manufacturing solutions for industrial applications.",
+      "address": "Changwon, Republic of Korea"
+    },
+    "Columns": {
+      "company": "Company",
+      "capabilities": "Capabilities",
+      "support": "Support"
+    },
+    "Links": {
+      "aboutUs": "About Us",
+      "history": "Company History",
+      "facilities": "Facilities",
+      "qualityManagement": "Quality Management",
+      "careers": "Careers",
+      "news": "News",
+      "cncMilling": "CNC Milling",
+      "cncTurning": "CNC Turning",
+      "fiveAxisMachining": "5-Axis Machining",
+      "precisionGrinding": "Precision Grinding",
+      "surfaceTreatment": "Surface Treatment",
+      "assemblyServices": "Mechanical Assembly",
+      "contactUs": "Contact Us",
+      "requestQuote": "Request a Quote",
+      "faq": "Frequently Asked Questions",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfUse": "Terms of Use",
+      "sitemap": "Sitemap"
+    },
+    "copyright": "Copyright © 2015 Sewhan Industries Co., Ltd. All Rights Reserved."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Frequently Asked Questions",
+  "description": "Common questions about our machining services, materials and manufacturing processes.",
+  "items": [
+    {
+      "question": "What materials can you machine?",
+      "answer": "We machine carbon steel, stainless steel, aluminum alloys, brass and engineering plastics."
+    },
+    {
+      "question": "Do you manufacture prototypes?",
+      "answer": "Yes. Prototype manufacturing is available based on customer requirements."
+    },
+    {
+      "question": "What drawing file formats do you accept?",
+      "answer": "We accept PDF, DWG, DXF, STEP and IGES files, including their common file extensions."
+    },
+    {
+      "question": "Is there a minimum order quantity?",
+      "answer": "Minimum order quantities depend on component complexity, material and manufacturing requirements."
+    },
+    {
+      "question": "What is your typical production lead time?",
+      "answer": "Delivery schedules are determined after reviewing the drawings, required quantities and material specifications."
+    },
+    {
+      "question": "Can you provide inspection reports?",
+      "answer": "Yes. Inspection reports can be provided upon request according to project requirements."
+    },
+    {
+      "question": "Do you provide surface treatment services?",
+      "answer": "Yes. Surface treatment services are coordinated through specialized manufacturing partners."
+    },
+    {
+      "question": "Can you manufacture custom components?",
+      "answer": "Yes. We manufacture custom components according to customer-provided drawings and technical specifications."
+    }
+  ]
+}

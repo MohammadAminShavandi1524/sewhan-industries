@@ -1,0 +1,83 @@
+{
+  "title": "About Us",
+  "description": "About Sewhan Industries Co., Ltd., a precision machining and industrial manufacturing company established in 2004 in Changwon, South Korea.",
+  "Navigation": {
+    "companyOverview": "Company Overview",
+    "ceoMessage": "CEO Message",
+    "history": "Company History",
+    "visionValues": "Vision & Values"
+  },
+  "CompanyOverview": {
+    "title": "About Sewhan Industries",
+    "paragraph1": "Sewhan Industries Co., Ltd. is a precision machining company based in Changwon, South Korea.",
+    "paragraph2": "Since our establishment in 2004, we have focused on manufacturing precision metal components for industrial equipment and mechanical systems.",
+    "paragraph3": "Our experience covers a variety of materials, including carbon steel, stainless steel, aluminum alloys, brass and engineering plastics.",
+    "paragraph4": "We support customers throughout the manufacturing process, from initial drawing review and material selection to machining, inspection and delivery."
+  },
+  "CEOMessage": {
+    "title": "A Message from Our CEO",
+    "welcome": "Welcome to Sewhan Industries.",
+    "paragraph1": "Since our founding, we have built our business around a straightforward principle: every component we manufacture must meet the requirements of the customer who depends on it.",
+    "paragraph2": "Industrial manufacturing continues to evolve, bringing new challenges in accuracy, efficiency and production flexibility.",
+    "paragraph3": "At Sewhan Industries, we remain committed to improving our technical capabilities, developing our employees and maintaining responsible manufacturing practices.",
+    "position": "President & CEO",
+    "companyName": "Sewhan Industries Co., Ltd."
+  },
+  "History": {
+    "title": "Company History",
+    "year": "Year",
+    "event": "Event",
+    "Items": {
+      "2004": {
+        "title": "Company Establishment",
+        "description": "Sewhan Industries was established in Changwon, South Korea, with a focus on conventional machining and industrial components."
+      },
+      "2007": {
+        "title": "Introduction of CNC Machining",
+        "description": "Installation of CNC turning and vertical machining equipment."
+      },
+      "2010": {
+        "title": "Production Expansion",
+        "description": "Expansion of manufacturing capacity to support industrial machinery customers."
+      },
+      "2013": {
+        "title": "Quality Inspection Department",
+        "description": "Establishment of a dedicated dimensional inspection and quality management department."
+      },
+      "2014": {
+        "title": "10th Anniversary",
+        "description": "Sewhan Industries celebrated ten years of precision manufacturing."
+      }
+    }
+  },
+  "VisionValues": {
+    "title": "Vision & Values",
+    "visionTitle": "Vision",
+    "vision": "To become a trusted manufacturing partner for precision industrial components.",
+    "missionTitle": "Mission",
+    "mission": "To provide reliable machining solutions through engineering expertise, consistent manufacturing processes and responsible business practices.",
+    "valuesTitle": "Core Values",
+    "Items": {
+      "precision": {
+        "title": "Precision",
+        "description": "We pay attention to dimensional accuracy and manufacturing details."
+      },
+      "reliability": {
+        "title": "Reliability",
+        "description": "We take responsibility for our commitments and delivery schedules."
+      },
+      "improvement": {
+        "title": "Improvement",
+        "description": "We continuously review our processes and technical capabilities."
+      },
+      "partnership": {
+        "title": "Partnership",
+        "description": "We develop long-term relationships through clear communication and cooperation."
+      },
+      "safety": {
+        "title": "Safety",
+        "description": "We prioritize a safe and responsible working environment."
+      }
+    }
+  }
+}

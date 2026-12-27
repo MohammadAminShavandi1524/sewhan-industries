@@ -1,0 +1,62 @@
+{
+  "title": "Industries",
+  "heading": "Manufacturing Solutions Across Industries",
+  "description": "Our manufacturing services support equipment manufacturers and industrial suppliers operating in a variety of sectors.",
+  "products": "Products",
+  "Items": {
+    "automotive": {
+      "title": "Automotive",
+      "description": "We manufacture precision components for automotive production equipment, assembly systems and mechanical applications.",
+      "products": [
+        "Shafts",
+        "Bushings",
+        "Assembly Fixtures",
+        "Mounting Brackets",
+        "Machine Components"
+      ]
+    },
+    "industrialMachinery": {
+      "title": "Industrial Machinery",
+      "description": "We provide custom machining services for manufacturers of industrial machinery and production equipment.",
+      "products": [
+        "Bearing Housings",
+        "Drive Components",
+        "Machine Frames",
+        "Rollers",
+        "Guide Components"
+      ]
+    },
+    "semiconductorEquipment": {
+      "title": "Semiconductor Equipment",
+      "description": "We support equipment manufacturers with precision-machined components requiring controlled dimensions and surface quality.",
+      "products": [
+        "Aluminum Plates",
+        "Equipment Brackets",
+        "Precision Housings",
+        "Mounting Components",
+        "Positioning Fixtures"
+      ]
+    },
+    "energy": {
+      "title": "Energy",
+      "description": "We manufacture mechanical components for industrial energy equipment and supporting machinery.",
+      "products": [
+        "Connecting Flanges",
+        "Equipment Housings",
+        "Shaft Components",
+        "Support Structures"
+      ]
+    },
+    "roboticsAutomation": {
+      "title": "Robotics & Automation",
+      "description": "We supply custom components for automated production lines, robotic systems and material handling equipment.",
+      "products": [
+        "Robotic Brackets",
+        "Sensor Mounts",
+        "End-Effector Components",
+        "Positioning Plates",
+        "Conveyor Components"
+      ]
+    }
+  }
+}

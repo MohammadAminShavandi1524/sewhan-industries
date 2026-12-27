@@ -1,0 +1,26 @@
+{
+  "title": "Request a Quote",
+  "description": "Please provide your contact information and a brief description of your manufacturing requirements.",
+  "requiredNotice": "Fields marked with * are required.",
+  "submit": "Submit RFQ",
+  "demoNotice": "This form is for demonstration purposes only. No information or files will be transmitted.",
+  "success": "The quotation request form has been completed successfully. No information has been transmitted.",
+  "Fields": {
+    "fullName": "Full Name",
+    "companyName": "Company Name",
+    "email": "Email Address",
+    "partName": "Part Name",
+    "quantity": "Quantity",
+    "drawing": "Technical Drawing",
+    "projectDescription": "Project Description"
+  },
+  "Upload": {
+    "notice": "PDF, DWG, DXF, STEP, STP, IGS, IGES. Max. 25 MB.",
+    "invalidFormat": "Please select a supported file format.",
+    "invalidSize": "The selected file exceeds 25 MB."
+  },
+  "Privacy": {
+    "agreement": "I agree to the",
+    "link": "Privacy Policy"
+  }
+}

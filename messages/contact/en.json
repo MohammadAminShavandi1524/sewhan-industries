@@ -1,0 +1,36 @@
+{
+  "title": "Contact Us",
+  "description": "For general inquiries, technical discussions and quotations, please contact the appropriate department.",
+  "Information": {
+    "title": "Head Office & Manufacturing Facility",
+    "companyName": "Sewhan Industries Co., Ltd.",
+    "address": "Changwon-si, Gyeongsangnam-do, Republic of Korea"
+  },
+  "Departments": {
+    "general": "General Inquiries",
+    "sales": "Sales",
+    "engineering": "Engineering",
+    "quality": "Quality"
+  },
+  "BusinessHours": {
+    "title": "Business Hours",
+    "weekdays": "Monday – Friday: 08:30 – 17:30 (KST)",
+    "closed": "Closed on weekends and public holidays."
+  },
+  "Form": {
+    "title": "Contact Form",
+    "requiredNotice": "Fields marked with * are required.",
+    "submit": "Send Inquiry",
+    "success": "The form has been completed successfully. No information has been transmitted.",
+    "Fields": {
+      "fullName": "Full Name",
+      "companyName": "Company Name",
+      "country": "Country",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "department": "Department",
+      "subject": "Subject",
+      "message": "Message"
+    }
+  }
+}

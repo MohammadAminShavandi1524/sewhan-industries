@@ -1,0 +1,13 @@
+{
+  "title": "Privacy Policy",
+  "description": "Privacy policy and terms of use for the Sewhan Industries demonstration website.",
+  "Privacy": {
+    "paragraph1": "This demonstration website does not collect, store or transmit personal information, technical drawings or commercial inquiries through its contact forms.",
+    "paragraph2": "All information entered into the contact and quotation forms remains within the current browser session and is not submitted to a server by the forms."
+  },
+  "Terms": {
+    "title": "Terms of Use",
+    "paragraph1": "All company information, project descriptions and business details presented on this website are fictional and have been created for production purposes.",
+    "paragraph2": "The information presented on this website is for demonstration purposes only and does not constitute a commercial offer or an agreement to provide manufacturing services."
+  }
+}

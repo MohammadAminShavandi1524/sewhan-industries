@@ -1,0 +1,44 @@
+{
+  "title": "Facilities",
+  "heading": "Manufacturing Facilities",
+  "description": "Our manufacturing facility includes dedicated areas for machining, finishing, inspection, assembly and packaging.",
+  "ManufacturingEquipment": {
+    "title": "Manufacturing Equipment",
+    "items": [
+      "Vertical Machining Centers",
+      "Horizontal Machining Centers",
+      "CNC Turning Centers",
+      "5-Axis Machining Centers",
+      "Surface Grinding Machines",
+      "Cylindrical Grinding Machines",
+      "Conventional Milling Machines",
+      "Conventional Lathes"
+    ]
+  },
+  "InspectionEquipment": {
+    "title": "Inspection Equipment",
+    "items": [
+      "Coordinate Measuring Machine (CMM)",
+      "Optical Measuring System",
+      "Surface Roughness Tester",
+      "Digital Height Gauge",
+      "Hardness Tester",
+      "Profile Projector",
+      "Digital Micrometers",
+      "Bore Gauges"
+    ]
+  },
+  "ProductionProcess": {
+    "title": "Production Process",
+    "items": [
+      "Customer Inquiry & Drawing Review",
+      "Quotation",
+      "Material Procurement & Production Planning",
+      "CNC Machining",
+      "Surface Treatment",
+      "Quality Inspection",
+      "Assembly & Packaging",
+      "Delivery"
+    ]
+  }
+}

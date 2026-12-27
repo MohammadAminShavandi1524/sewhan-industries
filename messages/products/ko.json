@@ -1,0 +1,100 @@
+{
+  "title": "제품소개",
+  "heading": "산업용 정밀 가공 부품",
+  "description": "세환산업은 고객의 설계도면 및 기술 사양에 따라 다양한 기계 부품을 제조합니다.",
+  "Categories": {
+    "precisionMachinedParts": "정밀 가공 부품",
+    "shaftsBushings": "샤프트 및 부싱",
+    "flangesHousings": "플랜지 및 하우징",
+    "customComponents": "맞춤형 부품",
+    "jigsFixtures": "지그 및 치구"
+  },
+  "Details": {
+    "productCode": "제품번호",
+    "category": "제품분류",
+    "overview": "제품개요",
+    "specifications": "제품사양",
+    "applications": "적용 분야",
+    "documents": "제공 가능 서류",
+    "requestQuote": "견적문의"
+  },
+  "Specifications": {
+    "material": "재질",
+    "process": "가공 공정",
+    "diameter": "직경",
+    "overallLength": "전체 길이",
+    "dimensions": "제품 치수",
+    "surfaceFinish": "표면 조도",
+    "criticalTolerance": "주요 직경 공차",
+    "heatTreatment": "열처리",
+    "surfaceTreatment": "표면처리",
+    "customization": "주문 제작"
+  },
+  "Values": {
+    "cncMilling": "CNC 밀링",
+    "cncTurningGrinding": "CNC 선삭 및 연삭",
+    "clearAnodizing": "투명 아노다이징",
+    "passivation": "부동태 처리",
+    "uponRequest": "요청 시 가능",
+    "available": "가능"
+  },
+  "Items": {
+    "aluminumMountingPlate": {
+      "title": "알루미늄 장착 플레이트"
+    },
+    "precisionSupportBracket": {
+      "title": "정밀 지지 브래킷"
+    },
+    "precisionMountingPlate": {
+      "title": "정밀 장착 플레이트",
+      "paragraphs": [
+        "산업설비 및 자동화 부품의 설치와 정렬을 위해 제작된 정밀 가공 장착 플레이트입니다."
+      ]
+    },
+    "precisionDriveShaft": {
+      "title": "정밀 구동 샤프트",
+      "paragraphs": [
+        "SWI-SH-001은 산업기계 및 기계식 동력 전달 장치에 사용되는 정밀 가공 구동 샤프트입니다.",
+        "합금강을 소재로 제작되며 고객의 도면, 치수 및 표면 사양에 따라 주문 제작이 가능합니다."
+      ],
+      "applications": ["산업기계", "컨베이어 시스템", "자동화 설비"],
+      "documents": ["기술도면", "재질 증명서", "검사 성적서"]
+    },
+    "stainlessSteelShaft": {
+      "title": "스테인리스강 샤프트"
+    },
+    "bronzeBushing": {
+      "title": "청동 부싱"
+    },
+    "aluminumBearingHousing": {
+      "title": "알루미늄 베어링 하우징",
+      "paragraphs": [
+        "산업설비의 기계적 지지 및 정확한 베어링 위치 유지를 위해 CNC 가공으로 제작된 알루미늄 베어링 하우징입니다."
+      ]
+    },
+    "motorHousing": {
+      "title": "모터 하우징"
+    },
+    "connectingFlange": {
+      "title": "연결 플랜지"
+    },
+    "roboticArmBracket": {
+      "title": "로봇 암 브래킷"
+    },
+    "sensorMount": {
+      "title": "센서 장착대"
+    },
+    "linearGuideSupport": {
+      "title": "리니어 가이드 지지대"
+    },
+    "machiningFixture": {
+      "title": "가공 치구"
+    },
+    "assemblyJig": {
+      "title": "조립 지그"
+    },
+    "inspectionFixture": {
+      "title": "검사 치구"
+    }
+  }
+}

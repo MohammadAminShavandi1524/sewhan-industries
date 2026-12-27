@@ -1,0 +1,26 @@
+{
+  "title": "견적문의",
+  "description": "고객 연락처 및 가공 요청사항을 간략하게 입력해 주시기 바랍니다.",
+  "requiredNotice": "* 표시된 항목은 필수 입력 사항입니다.",
+  "submit": "견적 요청",
+  "demoNotice": "본 양식은 시연용입니다. 입력 정보 및 파일은 전송되지 않습니다.",
+  "success": "견적 요청 양식 작성이 완료되었습니다. 입력하신 정보는 전송되지 않았습니다.",
+  "Fields": {
+    "fullName": "성명",
+    "companyName": "회사명",
+    "email": "이메일",
+    "partName": "부품명",
+    "quantity": "수량",
+    "drawing": "기술도면",
+    "projectDescription": "요청사항"
+  },
+  "Upload": {
+    "notice": "PDF, DWG, DXF, STEP, STP, IGS, IGES. 최대 25 MB.",
+    "invalidFormat": "지원되는 파일 형식을 선택해 주십시오.",
+    "invalidSize": "파일 용량이 25 MB를 초과하였습니다."
+  },
+  "Privacy": {
+    "agreement": "다음 내용에 동의합니다:",
+    "link": "개인정보처리방침"
+  }
+}

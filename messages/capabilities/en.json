@@ -1,0 +1,125 @@
+{
+  "title": "Capabilities",
+  "heading": "Precision Machining Capabilities",
+  "description": "Our manufacturing capabilities cover a broad range of machining processes, supporting prototype development, small-batch manufacturing and repeat production.",
+  "applications": "Applications",
+  "availableProcesses": "Available Processes",
+  "availableTreatments": "Available Treatments",
+  "services": "Services",
+  "Items": {
+    "cncMilling": {
+      "title": "CNC Milling",
+      "paragraphs": [
+        "Our CNC milling services support the production of complex metal components with a variety of geometries and surface requirements.",
+        "We manufacture components based on customer-provided engineering drawings and CAD models."
+      ],
+      "applications": [
+        "Machine bases",
+        "Mounting plates",
+        "Brackets",
+        "Structural components",
+        "Equipment housings",
+        "Aluminum components"
+      ],
+      "processes": [
+        "3-Axis Milling",
+        "4-Axis Milling",
+        "Drilling",
+        "Tapping",
+        "Pocket Milling",
+        "Contour Milling"
+      ]
+    },
+    "cncTurning": {
+      "title": "CNC Turning",
+      "paragraphs": [
+        "We manufacture rotational components using CNC turning equipment designed for consistent dimensional accuracy and repeatability."
+      ],
+      "applications": [
+        "Drive shafts",
+        "Bushings",
+        "Sleeves",
+        "Rollers",
+        "Spacers",
+        "Threaded components"
+      ],
+      "processes": [
+        "External Turning",
+        "Internal Turning",
+        "Grooving",
+        "Threading",
+        "Facing",
+        "Boring"
+      ]
+    },
+    "fiveAxisMachining": {
+      "title": "5-Axis Machining",
+      "paragraphs": [
+        "Our 5-axis machining capabilities support components with complex geometries and multiple machining surfaces.",
+        "Multi-axis machining reduces the need for repeated workpiece repositioning and helps maintain alignment between machined features."
+      ],
+      "applications": [
+        "Complex aluminum housings",
+        "Robotic components",
+        "Precision fixtures",
+        "Curved mechanical components",
+        "Multi-surface industrial parts"
+      ]
+    },
+    "precisionGrinding": {
+      "title": "Precision Grinding",
+      "paragraphs": [
+        "Precision grinding is used for components requiring fine surface finishes and closely controlled dimensions."
+      ],
+      "processes": [
+        "Surface Grinding",
+        "Cylindrical Grinding",
+        "Internal Grinding",
+        "Finishing Operations"
+      ]
+    },
+    "surfaceTreatment": {
+      "title": "Surface Treatment",
+      "paragraphs": [
+        "We coordinate surface treatment processes with specialized suppliers based on material characteristics and customer requirements."
+      ],
+      "processes": [
+        "Anodizing",
+        "Black Oxide",
+        "Nickel Plating",
+        "Zinc Plating",
+        "Powder Coating",
+        "Passivation",
+        "Sandblasting",
+        "Heat Treatment"
+      ]
+    },
+    "assemblyServices": {
+      "title": "Mechanical Assembly",
+      "paragraphs": [
+        "We provide mechanical assembly services for machined components, helping customers simplify their manufacturing and procurement processes."
+      ],
+      "processes": [
+        "Component Assembly",
+        "Bearing Installation",
+        "Fastener Assembly",
+        "Mechanical Fitting",
+        "Subassembly Inspection",
+        "Protective Packaging"
+      ]
+    }
+  },
+  "Materials": {
+    "title": "Materials We Machine",
+    "material": "Material",
+    "grades": "Material Grades",
+    "Items": {
+      "carbonSteel": "Carbon Steel",
+      "stainlessSteel": "Stainless Steel",
+      "aluminum": "Aluminum Alloys",
+      "alloySteel": "Alloy Steel",
+      "copperBrass": "Copper & Brass",
+      "engineeringPlastics": "Engineering Plastics"
+    }
+  }
+}

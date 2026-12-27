@@ -1,0 +1,36 @@
+{
+  "title": "문의하기",
+  "description": "일반 문의, 기술 상담 및 견적에 관한 사항은 해당 담당 부서로 문의해 주시기 바랍니다.",
+  "Information": {
+    "title": "본사 및 생산시설",
+    "companyName": "세환산업 주식회사",
+    "address": "대한민국 경상남도 창원시"
+  },
+  "Departments": {
+    "general": "일반 문의",
+    "sales": "영업부",
+    "engineering": "기술부",
+    "quality": "품질관리부"
+  },
+  "BusinessHours": {
+    "title": "업무시간",
+    "weekdays": "월요일 – 금요일: 08:30 – 17:30 (한국시간)",
+    "closed": "주말 및 공휴일 휴무"
+  },
+  "Form": {
+    "title": "온라인 문의",
+    "requiredNotice": "* 표시된 항목은 필수 입력 사항입니다.",
+    "submit": "문의하기",
+    "success": "양식 작성이 완료되었습니다. 입력하신 정보는 전송되지 않았습니다.",
+    "Fields": {
+      "fullName": "성명",
+      "companyName": "회사명",
+      "country": "국가",
+      "email": "이메일",
+      "phone": "전화번호",
+      "department": "담당 부서",
+      "subject": "제목",
+      "message": "문의 내용"
+    }
+  }
+}

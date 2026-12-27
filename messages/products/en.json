@@ -1,0 +1,108 @@
+{
+  "title": "Products",
+  "heading": "Precision Components for Industrial Applications",
+  "description": "Sewhan Industries manufactures custom mechanical components according to customer drawings and technical specifications.",
+  "Categories": {
+    "precisionMachinedParts": "Precision Machined Parts",
+    "shaftsBushings": "Shafts & Bushings",
+    "flangesHousings": "Flanges & Housings",
+    "customComponents": "Custom Components",
+    "jigsFixtures": "Jigs & Fixtures"
+  },
+  "Details": {
+    "productCode": "Product Code",
+    "category": "Category",
+    "overview": "Product Overview",
+    "specifications": "Technical Specifications",
+    "applications": "Applications",
+    "documents": "Available Documents",
+    "requestQuote": "Request a Quote"
+  },
+  "Specifications": {
+    "material": "Material",
+    "process": "Manufacturing Process",
+    "diameter": "Diameter",
+    "overallLength": "Overall Length",
+    "dimensions": "Dimensions",
+    "surfaceFinish": "Surface Finish",
+    "criticalTolerance": "Critical Diameter Tolerance",
+    "heatTreatment": "Heat Treatment",
+    "surfaceTreatment": "Surface Treatment",
+    "customization": "Customization"
+  },
+  "Values": {
+    "cncMilling": "CNC Milling",
+    "cncTurningGrinding": "CNC Turning & Grinding",
+    "clearAnodizing": "Clear Anodizing",
+    "passivation": "Passivation",
+    "uponRequest": "Available upon request",
+    "available": "Available"
+  },
+  "Items": {
+    "aluminumMountingPlate": {
+      "title": "Aluminum Mounting Plate"
+    },
+    "precisionSupportBracket": {
+      "title": "Precision Support Bracket"
+    },
+    "precisionMountingPlate": {
+      "title": "Precision Mounting Plate",
+      "paragraphs": [
+        "A precision-machined mounting plate designed for the installation and alignment of industrial equipment and automation components."
+      ]
+    },
+    "precisionDriveShaft": {
+      "title": "Precision Drive Shaft",
+      "paragraphs": [
+        "The SWI-SH-001 is a precision-machined drive shaft designed for industrial machinery and mechanical transmission applications.",
+        "Manufactured from alloy steel, the component can be customized according to customer drawings, dimensional requirements and surface specifications."
+      ],
+      "applications": [
+        "Industrial Machinery",
+        "Conveyor Systems",
+        "Automation Equipment"
+      ],
+      "documents": [
+        "Technical Drawing",
+        "Material Certificate",
+        "Inspection Report"
+      ]
+    },
+    "stainlessSteelShaft": {
+      "title": "Stainless Steel Shaft"
+    },
+    "bronzeBushing": {
+      "title": "Bronze Bushing"
+    },
+    "aluminumBearingHousing": {
+      "title": "Aluminum Bearing Housing",
+      "paragraphs": [
+        "A CNC-machined aluminum bearing housing designed to provide mechanical support and accurate bearing positioning in industrial equipment."
+      ]
+    },
+    "motorHousing": {
+      "title": "Motor Housing"
+    },
+    "connectingFlange": {
+      "title": "Connecting Flange"
+    },
+    "roboticArmBracket": {
+      "title": "Robotic Arm Bracket"
+    },
+    "sensorMount": {
+      "title": "Sensor Mount"
+    },
+    "linearGuideSupport": {
+      "title": "Linear Guide Support"
+    },
+    "machiningFixture": {
+      "title": "Machining Fixture"
+    },
+    "assemblyJig": {
+      "title": "Assembly Jig"
+    },
+    "inspectionFixture": {
+      "title": "Inspection Fixture"
+    }
+  }
+}
